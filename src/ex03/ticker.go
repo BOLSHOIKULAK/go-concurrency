@@ -12,6 +12,8 @@ import (
 
 type InvalidArgument struct{}
 
+var _ error = InvalidArgument{}
+
 func main() {
 	k := flag.Uint("k", 0, "ticker step in seconds")
 

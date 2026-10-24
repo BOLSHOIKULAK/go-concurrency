@@ -8,6 +8,8 @@ import (
 
 type TooLargeNumber struct{}
 
+var _ error = TooLargeNumber{}
+
 func main() {
 	k := flag.Int("k", 0, "start of the number range")
 	n := flag.Int("n", 0, "end of the number range")
